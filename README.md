@@ -35,7 +35,7 @@ I build things at the intersection of **computer vision, LLM systems, industrial
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/salamon30/car-assistant-eval"><img src="https://raw.githubusercontent.com/salamon30/car-assistant-eval/main/docs/pipeline.svg" alt="Three test levels for an in-car LLM assistant"/></a>
-      <br/><b>In-car assistant, three test levels.</b> The same command as clean text, with simulated ASR errors, and as real speech with cabin noise. Text tests found 1 of 20 real bugs.
+      <br/><b>In-car assistant, three test levels.</b> The same command as clean text, with simulated ASR errors, and as synthesised speech with added noise. Text tests found 1 of 20 real bugs.
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/salamon30/rag-project"><img src="https://raw.githubusercontent.com/salamon30/rag-project/main/docs/architecture.svg" alt="RAG pipeline with reranking and grounded answers"/></a>
@@ -93,9 +93,9 @@ I build things at the intersection of **computer vision, LLM systems, industrial
 
 **Recently shipped**
 - **Dec 2026** · [predictive-maintenance](https://github.com/salamon30/predictive-maintenance) — turbofan remaining-life prediction with SHAP explanations, and a LangGraph agent that drafts maintenance tickets for approval
-- **Dec 2026** · [flight-deal-alert](https://github.com/salamon30/flight-deal-alert) — Telegram alerts for unusually cheap flights and error fares, every 3 hours on GitHub Actions
+- **Dec 2026** · [flight-deal-alert](https://github.com/salamon30/flight-deal-alert) — Telegram alerts for unusually cheap flights and error fares, hourly on GitHub Actions
 - **Dec 2026** · [portfolio](https://recepuzun.vercel.app) — site assistant with a published test set ([24/24](https://recepuzun.vercel.app/assistant)) and a 3D engine twin driven by the turbofan model
-- **Nov 2026** · [car-assistant-eval](https://github.com/salamon30/car-assistant-eval) — multi-fidelity evaluation of an in-car LLM assistant: text, simulated ASR errors, real speech + noise + Whisper, budget strategies
+- **Nov 2026** · [car-assistant-eval](https://github.com/salamon30/car-assistant-eval) — multi-fidelity evaluation of an in-car LLM assistant: text, simulated ASR errors, synthesised speech + noise + Whisper, budget strategies
 - **Oct 2026** · [rag-project](https://github.com/salamon30/rag-project) — evaluated RAG pipeline over medical-AI papers: cited answers, reranker, held-out test set, [live demo](https://medical-ai-papers.streamlit.app/)
 - **Jun 2026** · [werkstudent-agent](https://github.com/salamon30/werkstudent-agent) — AI job search agent: daily digest email + AI cover letter generation
 
